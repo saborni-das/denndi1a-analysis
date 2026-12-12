@@ -1,4 +1,4 @@
-# denndi1a-analysis
+# dennd1a-analysis
 # DENND1A V1 vs V2: protein comparison
 
 A beginner bioinformatics project comparing two versions (isoforms) of the human DENND1A gene.
